@@ -1,0 +1,118 @@
+Order_ID,Order_Date,Customer_ID,Customer_Name,City,Product_ID,Product_Name,Category,Quantity,Unit_Price,Discount,Sales_Amount,Payment_Method,Order_Status
+ORD0001,2025-04-25,C002,Priya Patil,Mumbai,P101,Laptop,Electronics,3.0,55000.0,0.05,156750.0,Credit Card,Delivered
+ORD0002,2025-01-17,C009,Karan Mehta,Mumbai,P102,Smartphone,Electronics,5.0,22000.0,0.15,93500.0,UPI,Delivered
+ORD0003,2025-01-14,C004,Neha Joshi,Nagpur,P104,Desk,Furniture,5.0,9000.0,0.2,36000.0,Net Banking,Shipped
+ORD0004,2025-10-29,C009,Karan Mehta,Mumbai,P107,Monitor,Electronics,2.0,12500.0,0.15,21250.0,Debit Card,Delivered
+ORD0005,2025-03-21,C003,Amit Deshmukh,Unknown,P107,Monitor,Electronics,3.0,12500.0,0.1,33750.0,Credit Card,Pending
+ORD0006,2025-07-03,C002,Priya Patil,Mumbai,P102,Smartphone,Electronics,4.0,22000.0,0.0,88000.0,Debit Card,Returned
+ORD0007,2025-03-05,C005,Sahil Khan,Aurangabad,P101,Laptop,Electronics,4.0,55000.0,0.2,176000.0,Cash,Delivered
+ORD0008,2025-10-23,C009,Karan Mehta,Mumbai,P105,Headphones,Accessories,5.0,1800.0,0.1,8100.0,Credit Card,Delivered
+ORD0009,2025-04-30,C001,Unknown,Pune,P104,Desk,Furniture,3.0,9000.0,0.0,27000.0,UPI,Cancelled
+ORD0010,2025-07-09,C005,Sahil Khan,Aurangabad,P108,Bookshelf,Furniture,3.0,4800.0,0.05,13680.0,Debit Card,Shipped
+ORD0011,2025-10-01,C005,Sahil Khan,Aurangabad,P102,Smartphone,Electronics,5.0,22000.0,0.05,104500.0,Credit Card,Shipped
+ORD0012,2025-04-23,C008,Pooja Shah,Pune,P107,Monitor,Electronics,3.0,12500.0,0.2,30000.0,Debit Card,Delivered
+ORD0013,2025-05-18,C004,Neha Joshi,Nagpur,P101,Laptop,Electronics,3.0,55000.0,0.15,140250.0,UPI,Shipped
+ORD0014,2025-07-22,C010,Anjali Pawar,Satara,P106,Keyboard,Accessories,2.0,1200.0,0.15,2040.0,Cash,Shipped
+ORD0015,2025-10-03,C005,Sahil Khan,Aurangabad,P103,Office Chair,Furniture,2.0,6500.0,0.2,10400.0,Debit Card,Returned
+ORD0016,2025-03-12,C007,Rohan More,Thane,P107,Monitor,Electronics,3.0,12500.0,0.05,35625.0,Net Banking,Cancelled
+ORD0017,2025-11-18,C002,Priya Patil,Mumbai,P101,Laptop,Electronics,1.0,55000.0,0.05,52250.0,Credit Card,Cancelled
+ORD0018,2025-11-02,C010,Anjali Pawar,Unknown,P102,Smartphone,Electronics,4.0,22000.0,0.15,74800.0,Cash,Returned
+ORD0019,2025-05-17,C005,Sahil Khan,Aurangabad,P101,Laptop,Electronics,1.0,55000.0,0.2,44000.0,Debit Card,Delivered
+ORD0020,2025-01-02,C005,Sahil Khan,Aurangabad,P107,Monitor,Electronics,2.0,12500.0,0.15,21250.0,Debit Card,Returned
+ORD0021,2025-11-08,C003,Amit Deshmukh,Nashik,P102,Smartphone,Electronics,3.0,22000.0,0.2,52800.0,Credit Card,Shipped
+ORD0022,2025-01-01,C006,Sneha Kulkarni,Kolhapur,P103,Office Chair,Furniture,5.0,6500.0,0.2,26000.0,Net Banking,Pending
+ORD0023,2025-06-07,C008,Pooja Shah,Pune,P101,Laptop,Electronics,1.0,55000.0,0.1,49500.0,Credit Card,Delivered
+ORD0024,2025-02-05,C004,Neha Joshi,Nagpur,P102,Smartphone,Electronics,1.0,22000.0,0.15,18700.0,Net Banking,Shipped
+ORD0025,2025-05-16,C003,Amit Deshmukh,Nashik,P108,Bookshelf,Furniture,5.0,4800.0,0.05,22800.0,Net Banking,Returned
+ORD0027,2025-04-26,C008,Pooja Shah,Pune,P108,Bookshelf,Furniture,1.0,4800.0,0.05,4560.0,UPI,Pending
+ORD0028,2025-01-04,C001,Rahul Sharma,Pune,P104,Desk,Furniture,5.0,9000.0,0.05,42750.0,UPI,Delivered
+ORD0029,2025-02-06,C004,Neha Joshi,Nagpur,P102,Smartphone,Electronics,1.0,22000.0,0.1,19800.0,Net Banking,Shipped
+ORD0030,2025-03-09,C005,Sahil Khan,Unknown,P108,Bookshelf,Furniture,2.0,4800.0,0.2,7680.0,Net Banking,Returned
+ORD0031,2025-04-08,C008,Pooja Shah,Pune,P104,Desk,Furniture,4.0,9000.0,0.15,30600.0,UPI,Delivered
+ORD0032,2025-08-28,C007,Unknown,Thane,P106,Keyboard,Accessories,4.0,1200.0,0.15,4080.0,UPI,Delivered
+ORD0033,2025-05-08,C001,Rahul Sharma,Pune,P107,Monitor,Electronics,3.0,12500.0,0.0,37500.0,Credit Card,Shipped
+ORD0035,2025-02-20,C004,Neha Joshi,Nagpur,P102,Smartphone,Electronics,4.0,22000.0,0.2,70400.0,UPI,Returned
+ORD0036,2025-07-28,C001,Rahul Sharma,Pune,P102,Smartphone,Electronics,2.0,22000.0,0.05,41800.0,Cash,Cancelled
+ORD0037,2025-07-14,C004,Neha Joshi,Nagpur,P107,Monitor,Electronics,1.0,12500.0,0.05,11875.0,UPI,Cancelled
+ORD0038,2025-12-23,C005,Sahil Khan,Aurangabad,P108,Bookshelf,Furniture,3.0,4800.0,0.15,12240.0,Net Banking,Cancelled
+ORD0039,2025-01-30,C003,Amit Deshmukh,Nashik,P104,Desk,Furniture,3.0,9000.0,0.05,25650.0,Net Banking,Returned
+ORD0040,2025-10-27,C001,Rahul Sharma,Pune,P106,Keyboard,Accessories,1.0,1200.0,0.0,1200.0,Cash,Returned
+ORD0041,2025-02-11,C009,Karan Mehta,Mumbai,P103,Office Chair,Furniture,1.0,6500.0,0.2,5200.0,Credit Card,Delivered
+ORD0042,2025-03-03,C010,Anjali Pawar,Satara,P102,Smartphone,Electronics,2.0,22000.0,0.15,37400.0,Net Banking,Shipped
+ORD0043,2025-08-03,C010,Anjali Pawar,Satara,P101,Laptop,Electronics,5.0,55000.0,0.0,275000.0,Net Banking,Returned
+ORD0044,2025-12-09,C009,Karan Mehta,Unknown,P106,Keyboard,Accessories,3.0,1200.0,0.05,3420.0,Debit Card,Shipped
+ORD0045,2025-08-23,C005,Sahil Khan,Aurangabad,P107,Monitor,Electronics,2.0,12500.0,0.1,22500.0,Debit Card,Delivered
+ORD0046,2025-02-21,C001,Rahul Sharma,Pune,P108,Bookshelf,Furniture,5.0,4800.0,0.2,19200.0,UPI,Returned
+ORD0047,2025-02-05,C004,Neha Joshi,Nagpur,P105,Headphones,Accessories,2.0,1800.0,0.1,3240.0,Credit Card,Pending
+ORD0048,2025-12-27,C005,Sahil Khan,Aurangabad,P103,Office Chair,Furniture,4.0,6500.0,0.2,20800.0,Debit Card,Returned
+ORD0049,2025-12-06,C009,Karan Mehta,Mumbai,P101,Laptop,Electronics,5.0,55000.0,0.1,247500.0,UPI,Shipped
+ORD0050,2025-03-21,C005,Sahil Khan,Aurangabad,P102,Smartphone,Electronics,1.0,22000.0,0.2,17600.0,Debit Card,Pending
+ORD0051,2025-12-18,C010,Anjali Pawar,Satara,P104,Desk,Furniture,3.0,9000.0,0.05,25650.0,Debit Card,Returned
+ORD0052,2025-11-21,C008,Pooja Shah,Pune,P105,Headphones,Accessories,1.0,1800.0,0.0,1800.0,Cash,Pending
+ORD0053,2025-11-23,C001,Rahul Sharma,Pune,P101,Laptop,Electronics,3.0,55000.0,0.05,156750.0,Debit Card,Shipped
+ORD0054,2025-02-27,C008,Pooja Shah,Pune,P107,Monitor,Electronics,5.0,12500.0,0.0,62500.0,UPI,Shipped
+ORD0055,2025-10-10,C009,Karan Mehta,Mumbai,P101,Laptop,Electronics,3.0,55000.0,0.2,132000.0,Credit Card,Cancelled
+ORD0056,2025-01-21,C003,Amit Deshmukh,Nashik,P101,Laptop,Electronics,3.0,55000.0,0.0,148500.0,Debit Card,Shipped
+ORD0057,2025-07-28,C004,Neha Joshi,Nagpur,P102,Smartphone,Electronics,3.0,22000.0,0.2,52800.0,Net Banking,Shipped
+ORD0058,2025-01-13,C004,Neha Joshi,Nagpur,P103,Office Chair,Furniture,2.0,6500.0,0.15,11050.0,Credit Card,Pending
+ORD0059,2025-12-26,C007,Rohan More,Unknown,P104,Desk,Furniture,3.0,9000.0,0.05,25650.0,UPI,Cancelled
+ORD0060,2025-08-24,C001,Rahul Sharma,Pune,P108,Bookshelf,Furniture,2.0,4800.0,0.05,9120.0,Debit Card,Pending
+ORD0061,2025-07-24,C004,Neha Joshi,Nagpur,P104,Desk,Furniture,1.0,9000.0,0.05,8550.0,Debit Card,Pending
+ORD0063,2025-10-25,C001,Rahul Sharma,Pune,P102,Smartphone,Electronics,3.0,22000.0,0.05,62700.0,Debit Card,Delivered
+ORD0064,2025-08-12,C002,Priya Patil,Mumbai,P107,Monitor,Electronics,3.0,12500.0,0.1,33750.0,Net Banking,Returned
+ORD0065,2025-05-11,C002,Unknown,Mumbai,P107,Monitor,Electronics,5.0,12500.0,0.05,59375.0,UPI,Cancelled
+ORD0066,2025-02-05,C001,Rahul Sharma,Pune,P104,Desk,Furniture,3.0,9000.0,0.15,22950.0,Debit Card,Returned
+ORD0067,2025-06-08,C006,Sneha Kulkarni,Kolhapur,P102,Smartphone,Electronics,3.0,22000.0,0.2,52800.0,Cash,Pending
+ORD0068,2025-04-09,C007,Rohan More,Thane,P105,Headphones,Accessories,5.0,1800.0,0.05,8550.0,UPI,Cancelled
+ORD0069,2025-01-01,C003,Amit Deshmukh,Nashik,P105,Headphones,Accessories,4.0,1800.0,0.2,5760.0,Debit Card,Pending
+ORD0070,2025-12-02,C004,Neha Joshi,Nagpur,P107,Monitor,Electronics,5.0,12500.0,0.2,50000.0,Debit Card,Cancelled
+ORD0071,2025-08-31,C008,Pooja Shah,Pune,P108,Bookshelf,Furniture,2.0,4800.0,0.2,7680.0,Credit Card,Delivered
+ORD0072,2025-12-11,C005,Sahil Khan,Aurangabad,P106,Keyboard,Accessories,1.0,1200.0,0.05,1140.0,Debit Card,Shipped
+ORD0073,2025-05-06,C004,Neha Joshi,Nagpur,P103,Office Chair,Furniture,1.0,6500.0,0.0,6500.0,Cash,Returned
+ORD0074,2025-04-10,C002,Priya Patil,Mumbai,P108,Bookshelf,Furniture,4.0,4800.0,0.2,15360.0,Cash,Delivered
+ORD0075,2025-02-24,C007,Rohan More,Thane,P104,Desk,Furniture,2.0,9000.0,0.0,18000.0,Cash,Shipped
+ORD0076,2025-05-08,C003,Amit Deshmukh,Nashik,P108,Bookshelf,Furniture,1.0,4800.0,0.2,3840.0,UPI,Cancelled
+ORD0077,2025-11-01,C003,Amit Deshmukh,Nashik,P108,Bookshelf,Furniture,5.0,4800.0,0.2,19200.0,Debit Card,Cancelled
+ORD0078,2025-03-23,C010,Anjali Pawar,Unknown,P107,Monitor,Electronics,5.0,12500.0,0.15,53125.0,Cash,Cancelled
+ORD0079,2025-09-06,C005,Sahil Khan,Aurangabad,P104,Desk,Furniture,3.0,9000.0,0.2,21600.0,Credit Card,Pending
+ORD0080,2025-05-20,C008,Pooja Shah,Pune,P102,Smartphone,Electronics,3.0,22000.0,0.05,62700.0,Debit Card,Pending
+ORD0081,2025-04-29,C009,Karan Mehta,Mumbai,P102,Smartphone,Electronics,2.0,22000.0,0.05,41800.0,Cash,Shipped
+ORD0082,2025-06-19,C004,Neha Joshi,Nagpur,P102,Smartphone,Electronics,4.0,22000.0,0.15,74800.0,Net Banking,Cancelled
+ORD0083,2025-07-19,C007,Rohan More,Thane,P101,Laptop,Electronics,2.0,55000.0,0.15,93500.0,Net Banking,Delivered
+ORD0084,2025-06-30,C010,Anjali Pawar,Satara,P107,Monitor,Electronics,4.0,12500.0,0.0,50000.0,Debit Card,Cancelled
+ORD0085,2025-05-20,C007,Rohan More,Thane,P104,Desk,Furniture,4.0,9000.0,0.05,34200.0,Cash,Cancelled
+ORD0086,2025-03-26,C001,Rahul Sharma,Pune,P107,Monitor,Electronics,3.0,12500.0,0.15,31875.0,Cash,Shipped
+ORD0087,2025-10-16,C010,Anjali Pawar,Satara,P101,Laptop,Electronics,4.0,55000.0,0.2,176000.0,UPI,Delivered
+ORD0088,2025-01-26,C007,Rohan More,Thane,P103,Office Chair,Furniture,4.0,6500.0,0.05,24700.0,Debit Card,Cancelled
+ORD0089,2025-06-22,C006,Sneha Kulkarni,Kolhapur,P104,Desk,Furniture,4.0,9000.0,0.1,32400.0,Cash,Pending
+ORD0090,2025-01-10,C007,Rohan More,Thane,P105,Headphones,Accessories,1.0,1800.0,0.15,1530.0,Net Banking,Delivered
+ORD0091,2025-01-16,C006,Sneha Kulkarni,Kolhapur,P104,Desk,Furniture,1.0,9000.0,0.0,9000.0,Credit Card,Shipped
+ORD0092,2025-08-31,C001,Rahul Sharma,Pune,P103,Office Chair,Furniture,-2.0,6500.0,0.05,12350.0,UPI,Returned
+ORD0093,2025-03-27,C004,Neha Joshi,Nagpur,P108,Bookshelf,Furniture,3.0,4800.0,0.1,12960.0,Net Banking,Returned
+ORD0094,2025-10-24,C002,Priya Patil,Mumbai,P103,Office Chair,Furniture,3.0,6500.0,0.0,19500.0,UPI,Pending
+ORD0095,2025-02-08,C010,Anjali Pawar,Satara,P107,Monitor,Electronics,4.0,12500.0,0.05,47500.0,Net Banking,Shipped
+ORD0096,2025-10-17,C002,Priya Patil,Mumbai,P105,Headphones,Accessories,5.0,1800.0,0.0,9000.0,UPI,Pending
+ORD0097,2025-09-17,C009,Karan Mehta,Unknown,P107,Monitor,Electronics,3.0,12500.0,0.0,37500.0,Debit Card,Delivered
+ORD0098,2025-07-05,C007,Rohan More,Thane,P108,Bookshelf,Furniture,1.0,4800.0,0.15,4080.0,Cash,Shipped
+ORD0099,2025-11-12,C007,Rohan More,Thane,P103,Office Chair,Furniture,5.0,6500.0,0.1,29250.0,Net Banking,Cancelled
+ORD0100,2025-06-15,C008,Pooja Shah,Pune,P107,Monitor,Electronics,5.0,12500.0,0.1,56250.0,Credit Card,Delivered
+ORD0101,2025-10-19,C005,Sahil Khan,Aurangabad,P108,Bookshelf,Furniture,2.0,4800.0,0.15,8160.0,Net Banking,Cancelled
+ORD0102,2025-04-04,C006,Sneha Kulkarni,Kolhapur,P101,Laptop,Electronics,4.0,55000.0,0.1,198000.0,Cash,Shipped
+ORD0103,2025-11-02,C006,Sneha Kulkarni,Kolhapur,P105,Headphones,Accessories,3.0,1800.0,0.1,4860.0,Debit Card,Returned
+ORD0104,2025-07-28,C001,Rahul Sharma,Pune,P104,Desk,Furniture,1.0,9000.0,0.05,8550.0,Cash,Returned
+ORD0105,2025-01-09,C004,Neha Joshi,Nagpur,P108,Bookshelf,Furniture,4.0,4800.0,0.15,16320.0,UPI,Pending
+ORD0106,2025-12-06,C004,Neha Joshi,Nagpur,P107,Monitor,Electronics,2.0,12500.0,0.1,22500.0,Net Banking,Pending
+ORD0107,2025-06-19,C008,Pooja Shah,Pune,P106,Keyboard,Accessories,4.0,1200.0,0.2,3840.0,Debit Card,Cancelled
+ORD0108,2025-03-03,C005,Sahil Khan,Aurangabad,P105,Headphones,Accessories,3.0,1800.0,0.05,5130.0,Credit Card,Pending
+ORD0109,2025-09-05,C002,Priya Patil,Mumbai,P103,Office Chair,Furniture,2.0,6500.0,0.05,12350.0,Debit Card,Returned
+ORD0110,2025-06-01,C009,Karan Mehta,Mumbai,P105,Headphones,Accessories,1.0,1800.0,0.05,1710.0,Credit Card,Pending
+ORD0111,2025-03-06,C003,Amit Deshmukh,Nashik,P105,Headphones,Accessories,1.0,1800.0,0.2,1440.0,Debit Card,Delivered
+ORD0112,2025-02-22,C001,Rahul Sharma,Pune,P105,Headphones,Accessories,2.0,1800.0,0.15,3060.0,UPI,Returned
+ORD0113,2025-06-24,C005,Sahil Khan,Aurangabad,P108,Bookshelf,Furniture,4.0,4800.0,0.15,16320.0,Credit Card,Delivered
+ORD0114,2025-07-25,C005,Sahil Khan,Aurangabad,P108,Bookshelf,Furniture,1.0,4800.0,0.2,4800.0,Cash,Delivered
+ORD0115,2025-10-16,C010,Anjali Pawar,Satara,P101,Laptop,Electronics,2.0,55000.0,0.05,104500.0,Debit Card,Returned
+ORD0116,2025-11-07,C004,Neha Joshi,Nagpur,P102,Smartphone,Electronics,5.0,22000.0,0.15,93500.0,Net Banking,Returned
+ORD0117,2025-06-02,C004,Neha Joshi,Nagpur,P107,Monitor,Electronics,4.0,12500.0,0.15,42500.0,Net Banking,Cancelled
+ORD0118,2025-04-17,C005,Sahil Khan,Aurangabad,P101,Laptop,Electronics,5.0,55000.0,0.0,275000.0,Credit Card,Pending
+ORD0119,2025-10-10,C002,Priya Patil,Mumbai,P103,Office Chair,Furniture,2.0,6500.0,0.05,12350.0,UPI,Shipped
+ORD0120,2025-08-29,C001,Rahul Sharma,Pune,P107,Monitor,Electronics,4.0,12500.0,0.2,40000.0,Debit Card,Delivered
